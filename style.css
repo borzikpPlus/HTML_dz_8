@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #c9e2ec;
+}
+
+.wrap {
+  width: 1180px;
+  margin: 40px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 350px);
+  gap: 18px;
+  background: #a9d0df;
+}
+
+.card {
+  display: grid;
+  gap: 10px;
+}
+
+.ph {
+  background: #bdbdbd;
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.h100 { height: 100px; }
+.h150 { height: 150px; }
+.h220 { height: 220px; }
+.h230 { height: 230px; }
+.h350 { height: 350px; }
+
+.text {
+  background: #fff;
+  padding: 12px;
+  line-height: 1.45;
+  color: #333;
+}
+
+h4 {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+}
